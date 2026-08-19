@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AATIKELLA HEMADRI - Resume</title>
+
+    <style>
+
+        /* =========================
+           GENERAL
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f4f6;
+            color: #222;
+            line-height: 1.5;
+        }
+
+
+        /* =========================
+           RESUME CONTAINER
+        ========================= */
+
+        .resume {
+            width: 850px;
+            max-width: 95%;
+            margin: 30px auto;
+            background: white;
+            padding: 40px 50px;
+
+            box-shadow:
+                0 5px 25px rgba(0, 0, 0, 0.12);
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .header {
+            text-align: center;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #222;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            font-size: 13px;
+            color: #444;
+        }
+
+        .contact span {
+            margin: 0 5px;
+        }
+
+        .contact a {
+            color: #222;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* =========================
+           SECTIONS
+        ========================= */
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+
+            border-bottom: 1px solid #222;
+
+            padding-bottom: 4px;
+            margin-bottom: 10px;
+        }
+
+
+        /* =========================
+           PROFILE
+        ========================= */
+
+        .profile-list {
+            padding-left: 20px;
+        }
+
+        .profile-list li {
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+
+        /* =========================
+           EDUCATION
+        ========================= */
+
+        .education-item {
+            margin-bottom: 14px;
+        }
+
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .education-name {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .education-date {
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .education-degree {
+            font-size: 14px;
+        }
+
+        .education-location {
+            font-size: 13px;
+            color: #555;
+        }
+
+        .education-details {
+            padding-left: 20px;
+            margin-top: 3px;
+        }
+
+        .education-details li {
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           PROJECTS
+        ========================= */
+
+        .project {
+            margin-bottom: 15px;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .project-title {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .project-date {
+            font-size: 13px;
+        }
+
+        .project-list {
+            padding-left: 20px;
+            margin-top: 4px;
+        }
+
+        .project-list li {
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+
+        /* =========================
+           CERTIFICATIONS
+        ========================= */
+
+        .certification {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           SKILLS
+        ========================= */
+
+        .skills {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        .skills strong {
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           LANGUAGES
+        ========================= */
+
+        .languages {
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           PRINT BUTTON
+        ========================= */
+
+        .print-container {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .print-button {
+            background: #222;
+            color: white;
+
+            border: none;
+            border-radius: 5px;
+
+            padding: 10px 20px;
+
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .print-button:hover {
+            background: #444;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 700px) {
+
+            .resume {
+                width: 95%;
+                padding: 25px;
+            }
+
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .education-header,
+            .project-header {
+                display: block;
+            }
+
+            .education-date,
+            .project-date {
+                margin-top: 2px;
+            }
+
+        }
+
+
+        /* =========================
+           PRINT
+        ========================= */
+
+        @media print {
+
+            body {
+                background: white;
+            }
+
+            .resume {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 25px 40px;
+                box-shadow: none;
+            }
+
+            .print-container {
+                display: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         PRINT BUTTON
+    ========================= -->
+
+    <div class="print-container">
+
+        <button
+            class="print-button"
+            onclick="window.print()">
+
+            Download / Print Resume
+
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         RESUME
+    ========================= -->
+
+    <div class="resume">
+
+
+        <!-- =========================
+             HEADER
+        ========================= -->
+
+        <div class="header">
+
+            <h1>
+                AATIKELLA HEMADRI
+            </h1>
+
+            <div class="contact">
+
+                <span>
+                    📞
+                    <a href="tel:+916304665348">
+                        +91 6304665348
+                    </a>
+                </span>
+
+                <span>|</span>
+
+                <span>
+                    ✉
+                    <a href="mailto:hemadriaatikella@gmail.com">
+                        hemadriaatikella@gmail.com
+                    </a>
+                </span>
+
+                <span>|</span>
+
+                <span>
+                    📍 Hyderabad, Telangana
+                </span>
+
+                <br>
+
+                <span>
+                    GitHub:
+                    <a
+                        href="https://github.com/hemadriaatikella"
+                        target="_blank">
+
+                        hemadriaatikella
+
+                    </a>
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             PROFILE
+        ========================= -->
+
+        <div class="section">
+
+            <div class="section-title">
+                Profile
+            </div>
+
+            <ul class="profile-list">
+
+                <li>
+                    Motivated Software Engineering graduate with
+                    knowledge of Python, C, Data Structures,
+                    Algorithms, Machine Learning, and Web Development.
+                </li>
+
+                <li>
+                    Passionate about developing efficient software
+                    solutions and eager to contribute to innovative
+                    projects while continuously learning new
+                    technologies.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- =========================
+             EDUCATION
+        ========================= -->
+
+        <div class="section">
+
+            <div class="section-title">
+                Education
+            </div>
+
+
+            <div class="education-item">
+
+                <div class="education-header">
+
+                    <div class="education-name">
+                        Samskruti College of Engineering and Technology
+                    </div>
+
+                    <div class="education-date">
+                        2022 -- 2026
+                    </div>
+
+                </div>
+
+                <div class="education-degree">
+                    Bachelor of Technology in Data Science
+                </div>
+
+                <div class="education-location">
+                    Hyderabad, Telangana
+                </div>
+
+                <ul class="education-details">
+
+                    <li>
+                        <strong>CGPA:</strong> 6.5/10
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <div class="education-header">
+
+                    <div class="education-name">
+                        Vignan Vidhyalayam Junior College
+                    </div>
+
+                    <div class="education-date">
+                        2022
+                    </div>
+
+                </div>
+
+                <div class="education-degree">
+                    Class XII
+                </div>
+
+                <div class="education-location">
+                    Hyderabad, Telangana
+                </div>
+
+                <ul class="education-details">
+
+                    <li>
+                        <strong>Percentage:</strong> 70%
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <div class="education-header">
+
+                    <div class="education-name">
+                        Vignan School
+                    </div>
+
+                    <div class="education-date">
+                        2020
+                    </div>
+
+                </div>
+
+                <div class="education-degree">
+                    Class X
+                </div>
+
+                <div class="education-location">
+                    Hyderabad, Telangana
+                </div>
+
+                <ul class="education-details">
+
+                    <li>
+                        <strong>Percentage:</strong> 87%
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             PROJECTS
+        ========================= -->
+
+        <div class="section">
+
+            <div class="section-title">
+                Projects
+            </div>
+
+
+            <!-- PROJECT 1 -->
+
+            <div class="project">
+
+                <div class="project-header">
+
+                    <div class="project-title">
+                        Agentic AI Calling Automation
+                    </div>
+
+                </div>
+
+                <ul class="project-list">
+
+                    <li>
+                        Developed a dashboard to track campaign
+                        performances, improving report efficiency.
+                    </li>
+
+                    <li>
+                        Worked on an AI-based calling automation
+                        concept for business communication and
+                        workflow automation.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project">
+
+                <div class="project-header">
+
+                    <div class="project-title">
+                        AI Healthcare Chatbot System
+                    </div>
+
+                </div>
+
+                <ul class="project-list">
+
+                    <li>
+                        Developed an intent-based healthcare chatbot
+                        using Python, Machine Learning, and NLP.
+                    </li>
+
+                    <li>
+                        Implemented intent recognition to provide
+                        relevant healthcare responses.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="project">
+
+                <div class="project-header">
+
+                    <div class="project-title">
+                        Face Mask Detection
+                    </div>
+
+                </div>
+
+                <ul class="project-list">
+
+                    <li>
+                        Developed a face mask detection system using
+                        Python and OpenCV.
+                    </li>
+
+                    <li>
+                        Implemented image processing techniques for
+                        real-time face mask detection.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             CERTIFICATIONS
+        ========================= -->
+
+        <div class="section">
+
+            <div class="section-title">
+                Certifications
+            </div>
+
+            <p class="certification">
+                Internship Completion Certificate -- NxtChapter
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             SKILLS
+        ========================= -->
+
+        <div class="section">
+
+            <div class="section-title">
+                Skills
+            </div>
+
+            <ul class="skills">
+
+                <li>
+                    <strong>Programming Languages:</strong>
+                    C, Python
+                </li>
+
+                <li>
+                    <strong>Core Subjects:</strong>
+                    Algorithms, Data Structures
+                </li>
+
+                <li>
+                    <strong>Frontend:</strong>
+                    HTML, CSS
+                </li>
+
+                <li>
+                    <strong>Databases:</strong>
+                    MongoDB, MySQL
+                </li>
+
+                <li>
+                    <strong>Backend:</strong>
+                    Django
+                </li>
+
+                <li>
+                    <strong>Tools:</strong>
+                    Advanced Excel, GitHub, Google Colab,
+                    Postman, Power BI, VS Code
+                </li>
+
+                <li>
+                    <strong>Soft Skills:</strong>
+                    Communication, Problem Solving,
+                    Quick Learning, Teamwork,
+                    Time Management
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- =========================
+             LANGUAGES
+        ========================= -->
+
+        <div class="section">
+
+            <div class="section-title">
+                Languages
+            </div>
+
+            <p class="languages">
+
+                English
+                &nbsp; | &nbsp;
+                Telugu
+                &nbsp; | &nbsp;
+                Hindi
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</body>
+
+</html>
